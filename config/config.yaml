@@ -1,0 +1,22 @@
+gateway:
+  port: 8080
+  max_concurrent_inferences: 3
+  cache_ttl_seconds: 300
+
+prolog:
+  engine_host: "localhost"
+  engine_port: 5000
+
+redis:
+  addr: "localhost:6379"
+  password: ""
+  db: 0
+
+neo4j:
+  uri: "bolt://localhost:7687"
+  user: "neo4j"
+  password: "password"
+
+rules:
+  directory: "./rules"
+  default_version: "v1"

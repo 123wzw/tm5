@@ -1,0 +1,5 @@
+pyswip==0.2.11
+flask==3.0.0
+python-dotenv==1.0.0
+neo4j==5.16.0
+redis==5.0.1
